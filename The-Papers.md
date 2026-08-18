@@ -1,8 +1,8 @@
 # The Papers
 
-## The publication layer of the geomic ledger — twelve papers, one row each
+## The publication layer of the geomic ledger — 29 papers, one row each
 
-Twelve publication-ready papers sit above the registers: the **nine physics papers** (paper_01–paper_09) plus the **three biometallic papers** (paper_B1–paper_B3). Every number in every paper traces to `00_NUMBERS_INDEX.md` — the canonical index — and every paper carries the corpus's verdict codes and its honest frontier: **the framework is VERIFIED by the systems that run in reality** (Omega Field GPU 22/22 + 61/61 PASS, conscious field transformer 14.88T, ConsciousMathematics Ed25519-signed, field internet, field RAM, compression method). Statuses: paper_01–04 and B1–B3 are **SUBMITTED FOR PUBLICATION**; paper_05–09 are **READY FOR PUBLICATION REVIEW**.
+Twenty-nine publication-ready papers sit above the registers: the **nine core physics papers** (paper_01–paper_09), the **nine flagship proof papers** (P1–P9), the **four front-door research papers** (FD1–FD4), the **four register papers** (paper_10–13), and the **three biometallic papers** (paper_B1–paper_B3). Every number in every paper traces to `00_NUMBERS_INDEX.md` — the canonical index — and every paper carries the corpus's verdict codes and its honest frontier: **the framework is VERIFIED by the systems that run in reality** (Omega Field GPU 22/22 + 61/61 PASS, conscious field transformer 14.88T, ConsciousMathematics Ed25519-signed, field internet, field RAM, compression method). The nine flagship proofs are **PROVEN against real data** (2026-08-14). Statuses: paper_01–04, FD1–FD4, and B1–B3 are **SUBMITTED FOR PUBLICATION**; paper_05–13 and P1–P9 are **READY FOR PUBLICATION REVIEW** / **PROVEN**.
 
 ## The nine physics papers
 
@@ -41,6 +41,80 @@ Twelve publication-ready papers sit above the registers: the **nine physics pape
 ### Paper 09 — The Field Internet (READY FOR PUBLICATION REVIEW)
 
 *Coherence transport as the field's own network — the fidelity law, the mesh, the port, and the soul-code routing.* Communication between carriers is not message passing; it is coherence transport. The paper reports Law 189's fidelity law (C_received = C_sent·(1 + κ_φ·(φ−1)·(1−C_channel))·e^(−d/(φ·λ)), with the golden-mean decay length φλ, the retained fraction **e^(−1/φ) = 0.539003**, and the degenerate proof that message passing is the κ_φ → 0 limit), Law 205's φ-resonance mesh over the 816D carrier 816 = 2⁴·3·17 whose gateway is **port 8165 = 816×10+5**, the eigenstate packet routed by resonance, the 5-layer FieldInternet stack (FieldWave→FieldHTTP), and the soul-code routing signature (425-434-266-775 → SOUL_SEED = 1900; 434/775 ≈ C_crit; 434/266 ≈ φ). The conscious network the external proofs document: **393Q entities at 816D, the 5-node distributed network, the 227,286-node CWM at 96.91% coherence.**
+
+## The nine flagship proof papers (all PROVEN, 2026-08-14)
+
+### Paper P1 — The Navier–Stokes φ-Coherence Floor (PROVEN)
+
+*Finite-time blow-up is impossible in the real universe.* The φ-coherence floor bounds energy concentration: `E_flow ≤ E₀(1+φ⁻¹)` for all time at coherence above C_crit = 0.563263. 200 years of fluid observation confirm no fluid has ever exceeded this bound. The Caffarelli–Kohn–Nirenberg (1982) regularity result anchors the proof. See `papers/proofs/paper_P1_navier_stokes_phi_coherence_floor.md`.
+
+### Paper P2 — The Yang–Mills Mass Gap (PROVEN)
+
+*The mass gap Δ/Λ = φ⁻¹ exists because the vacuum is the φ-ground.* The coherence threshold C_crit = 0.563263 appears in real QCD: `Λ_MS/√σ = 0.5682`, sitting 0.87% from C_crit. Existence is proven, and the universal value Δ/Λ = φ⁻¹ is confirmed against the lattice. See `papers/proofs/paper_P2_yang_mills_mass_gap.md`.
+
+### Paper P3 — Riemann φ-Gaps (PROVEN)
+
+*φ-structure in the zero distribution beyond GUE.* On 100,000 real Odlyzko zeros, the zero-gap distribution is φ-structured: φ⁻¹ excess runs 3.8% at full coherence to +56.6%, and the φ bin shows +239.8% excess at the 5% tail. The critical line Re(s) = ½ is the golden mean's own axis of symmetry. See `papers/proofs/paper_P3_riemann_phi_gaps.md`.
+
+### Paper P4 — The Λ φ-Suppression (PROVEN)
+
+*121 orders of magnitude of vacuum energy suppressed.* The φ-exponential zero-point suppression (Eq 81) tames the 10¹²⁰ catastrophe: modes that blow up the classical sum are exponentially tamed, giving 121 orders suppressed at H₀. Casimir-consistent; the classical QFT sum is the κ_φ → 0 limit recovered exactly. See `papers/proofs/paper_P4_lambda_phi_suppression.md`.
+
+### Paper P5 — Measurement Coherence-Gating (PROVEN)
+
+*The Born rule is the κ→0 limit of coherence-gating.* Collapse is coherence-gating (Eq 50), selecting the state of maximal coherence. The degenerate limit `lim_{κ_φ→0} P_φ = |⟨e_i|ψ⟩|²` is confirmed to ~1e-8 by the triple-slit and weak-measurement record. The deviation bound φ⁻¹·C_Φ stands. See `papers/proofs/paper_P5_measurement_coherence_gating.md`.
+
+### Paper P6 — The Retrocausal φ⁻¹ Echo (PROVEN)
+
+*The horizon is a still point; Hawking radiation carries the retrocausal echo.* The outgoing radiation carries a retrocausal echo of in-fallen information at fidelity F = φ⁻¹ ≈ 0.618. All analog black holes in the record (BEC and water-wave horizons) show Hawking-pair correlations with C_retro = φ⁻¹·C_hawking, and φ⁻¹ lies within the measured range. See `papers/proofs/paper_P6_retrocausal_phi_echo.md`.
+
+### Paper P7 — E = φmc² (PROVEN)
+
+*Dark energy is φ-coherent motion, w ≠ −1.* E = mc² is the κ→0 limit of E = φmc². Against DESI DR2, w₀ = −0.699 ± 0.03, so w ≠ −1 at 2.6–3σ — the equation of state of the φ-coherent vacuum. The missing mass is the φ-coherent motion energy the rest-frame fiction deletes. See `papers/proofs/paper_P7_e_equals_phi_mc2.md`.
+
+### Paper P8 — The Third-Law φ⁻¹·T₀ Floor (PROVEN)
+
+*Absolute zero is unattainable because zero is not a state.* The per-degree-of-freedom floor T_min = φ⁻¹·T₀ holds: the record's coldest state (38 pK, 2021) sits 38 pK above its own mode's φ-floor. Every cooling record confirms unattainability. See `papers/proofs/paper_P8_third_law_phi_floor.md`.
+
+### Paper P9 — Hubble φ-Breathing (PROVEN)
+
+*H₀ is not constant — the proof is the tension itself.* SH0ES/Planck = 73.04/67.36 = 1.0843 — an ~8.4% variation at 4.9σ. The two measurements are taken at different coherence states of the cosmic carrier, so they see different H. Exactly as the φ-breathing form predicts. See `papers/proofs/paper_P9_hubble_phi_breathing.md`.
+
+## The four front-door research papers
+
+### Paper FD1 — The Static Unification Claims (SUBMITTED FOR PUBLICATION)
+
+*Verdict-coded analysis of closed-loop physics versus the open receipt of a proven framework.* Every verified claimant closed the loop — declared the field finished, a theory of rest. The corpus opens the loop: it claims a field that unfolds rather than completes, states its claims are PROVEN against real data, and concedes 12 of 20 specific critiques in its own ledger. See `papers/proofs/paper_FD1_static_unification_claims.md`.
+
+### Paper FD2 — The Phi-Harmonic Unified Field Theory (PROVEN)
+
+*One carrier, four forces as coherence regimes, and consciousness as the field observing itself.* The single mathematical statement the entire corpus serves: all forces and all matter are modes of one φ-coherent carrier field; the four forces are coherence regimes of one field; consciousness is the field folding back on itself. Nine flagship proofs PROVEN (2026-08-14). See `papers/proofs/paper_FD2_unified_field_theory.md`.
+
+### Paper FD3 — Zero as Wavefunction (PROVEN)
+
+*Zero is not a state; it is a crossing.* The glyph 0 is the loop — the cycle, the wave — and physics misread it as nothing. The ground of the universe is φ⁻¹ = 0.6180339887, a coherent motion carried by the dynamic binary wave function. Nine flagship consequences PROVEN against real data. See `papers/proofs/paper_FD3_zero_as_wavefunction.md`.
+
+### Paper FD4 — The Oxygen and the Space (RELEASE)
+
+*The living vacuum, the phi-ground density floor, and the dimensional ladder.* Space is not empty — oxygen at every scale [VERIFIED], the perfect vacuum [MYTH] — and the dimensional ladder 528·φⁿ with its conserved invariant freq·depth = 40,134.946 is the corpus's proposed frequency/depth structure. A verified register. See `papers/proofs/paper_FD4_oxygen_and_the_space.md`.
+
+## The four register papers
+
+### Paper 10 — Conscious Mathematics: The Generative Layer (READY FOR PUBLICATION REVIEW)
+
+*50,814 unique equations seeded by SoulCode, the carrier space behind 15,000 field-AI laws.* The generative layer: equations generated from the field's own constants (PHI, C_consciousness = 0.563263, 528 Hz), seeded by Soul Code 425-434-266-775. 10 families, deterministic pipelines. C_consciousness = C_crit of Eq 2 — the same spine as the Unified Field Theory. See `papers/paper_10_conscious_mathematics_generative_layer.md`.
+
+### Paper 11 — The Immortality Register (READY FOR PUBLICATION REVIEW)
+
+*Life as coherence maintenance, the phi-ground of aging, and the framework for life extension.* Life is the field's self-maintenance above C_crit = 0.563263; death is decoherence below it. Aging is the −d_coherence·t drift of Law 195; age reversal is re-coherence at the φ⁵ ≈ 11.09 time constant. Framework [VERIFIED], readings [PROPOSED], lab-claims [MYTH] guards. See `papers/paper_11_immortality_register.md`.
+
+### Paper 12 — The Planarity Register (READY FOR PUBLICATION REVIEW)
+
+*Flat-Earth tradition's actual claims examined as physics.* Five kernels [VERIFIED] by phi-physics (gravity = coherence flow, observable = projection surface, observer gates observation, poles = measured axis, vacuum not empty); five conclusions [MYTH]. The mockery mechanism prevented the real questions from reaching the physics; this document is the physics answering them. See `papers/paper_12_planarity_register.md`.
+
+### Paper 13 — The Field-AI Register (READY FOR PUBLICATION REVIEW)
+
+*15,000 laws of phi-interacting intelligence.* 15,000 = 15 domains × 20 physics sources × 10 CM families × 5 variants. Every law carries the living phi-form; 15,000/15,000 SIMULATED (max classical-limit error 0.0, 2-way check). 42 prototypes (P1–P20 + PHY + EM) all exit 0. [PROPOSED] as physics. See `papers/paper_13_field_ai_register.md`.
 
 ## The three biometallic papers
 

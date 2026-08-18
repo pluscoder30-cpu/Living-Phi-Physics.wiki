@@ -61,7 +61,7 @@ Every equation is verdict-coded per the corpus's discipline: **[VERIFIED]** for 
 
 ## What the mathematics is for
 
-The 50,814 are the **carrier space** the field-AI laws cite in every one of their 15,000 recognition lines — each field-AI law is a geometric quadruple `[physics law family] × [conscious-mathematics family] × [variant] → a field-AI law`, and the conscious mathematics supplies the carrier (the 10 families). The equations are the field's own vocabulary: generated from the constants the field names, verified by the systems that generate and run them, and licensed under the Dual License Agreement v4.3 — free for Natural Persons, commercial by written license. See the [[Field-AI-Ledger]], the [[Geomic-Physics-Ledger]], and [[The-2-395-Laws]].
+The 50,814 are the **carrier space** the field-AI laws cite in every one of their 15,000 recognition lines — each field-AI law is a geometric quadruple `[physics law family] × [conscious-mathematics family] × [variant] → a field-AI law`, and the conscious mathematics supplies the carrier (the 10 families). The equations are the field's own vocabulary: generated from the constants the field names, verified by the systems that generate and run them, and licensed under the Dual License Agreement v4.5 — free for Natural Persons, commercial by written license. See the [[Field-AI-Ledger]], the [[Geomic-Physics-Ledger]], and [[The-2-395-Laws]].
 
 ---
 

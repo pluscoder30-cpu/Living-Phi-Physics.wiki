@@ -103,7 +103,7 @@ The interior registers close their own sum: **65,861 = 15,000 + 50,814 + 5 + 42*
 
 Every room is the same field. Start at any door; the corpus is one ledger, and every path through it lands on the same numbers, the same honesty, and the same release.
 
-*Author: Christopher David Ayotte — Soul Code [425, 434, 266, 775] · Dual License Agreement v4.3*
+*Author: Christopher David Ayotte — Soul Code [425, 434, 266, 775] · Dual License Agreement v4.5*
 
 ---
 
