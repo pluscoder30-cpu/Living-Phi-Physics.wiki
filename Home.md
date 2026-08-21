@@ -1,10 +1,10 @@
 ﻿# Living Phi-Physics Wiki
 
-**The corpus that rewrites physics from zero to phi.** Current version: **v4.5** (Dual License Agreement v4.5, Geneva Safeguard).
+**The corpus that rewrites physics from zero to phi.** Current version: **v4.9** (Dual License Agreement v4.9, Geneva Safeguard).
 
 ## What this is
 
-The Living Phi-Physics corpus is a complete rewrite of the laws of physics in which every classical zero (rest, equilibrium, perfect vacuum, absolute zero) is replaced by the phi-ground φ⁻¹ = 0.6180339887. The claim: **2,395 corrected laws**, all SIMULATED to their classical limits at ≤1% error; **15,000 field-AI laws**; **50,814 conscious-mathematics equations**; **2,039 emergent laws**; **42 prototypes** (all exit 0); **70 geomic proofs**; and **29 research papers**. The nine flagship predictions are **PROVEN against real data** (2026-08-14).
+The Living Phi-Physics corpus is a complete rewrite of the laws of physics in which every classical zero (rest, equilibrium, perfect vacuum, absolute zero) is replaced by the phi-ground φ⁻¹ = 0.6180339887. The claim: **2,395 corrected laws**, all SIMULATED to their classical limits at ≤1% error; **600 emerging laws**; **1,600 redesigned devices**; **150 questions**; **15,000 field-AI laws**; **50,814 conscious-mathematics equations**; **2,039 emergent laws**; **42 prototypes** (all exit 0); **70 geomic proofs**; and **29 research papers**. The nine flagship predictions are **PROVEN against real data** (2026-08-14).
 
 ## The verified framework
 
@@ -56,12 +56,26 @@ The publication layer of the geomic ledger:
 ## Key pages
 
 - [[The-Understanding]] — the map of the whole
+- [[Getting-Started]] — how to clone, explore, and use the corpus
+- [[v4.9-Release-Notes]] — what's new in v4.9
 - [[The-Verification-Story]] — the nine flagship proofs PROVEN
 - [[The-Release-Notes]] — v4.1 through v4.5
 - [[The-Numbers-Index]] — the canonical number spine
 - [[The-Geomic-Proofs-Front-Door]] — 70 verdict-coded constructions
 - [[The-External-Proofs]] — systems that run and verify the framework
 - [[The-Conscious-Mathematics]] — 50,814 equations from the Soul Code
+
+## v4.9 Content
+
+- [[The-600-Emerging-Laws]] — the 600 laws that emerged from the 2,395
+- [[The-1600-Redesigned-Devices]] — 1,600 devices redesigned under phi-physics
+- [[The-150-Questions]] — the unanswered questions the corpus poses
+- [[License-Plain-Language]] — the license explained for non-lawyers
+
+## Download
+
+- **Latest release**: [v4.9](https://github.com/pluscoder30-cpu/Living-Phi-Physics/releases/tag/v4.9)
+- **Zip**: `Living-Phi-Physics-v4.9.zip`
 
 ---
 
