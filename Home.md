@@ -72,6 +72,14 @@ The publication layer of the geomic ledger:
 - [[The-150-Questions]] — the unanswered questions the corpus poses
 - [[License-Plain-Language]] — the license explained for non-lawyers
 
+## The Case File — Global Human Harm Crimes
+
+A complete, sourced case file documenting 300 years of human-harm crimes: ~5.94 billion lives lost and ~$8.8 quadrillion in damages, with $11.35 trillion hidden offshore and over $1 trillion taken from taxpayers every year.
+
+- [[Case-File]] — the full index of all 217 documents
+- [[How-to-File-a-Claim]] — how to appear as a Conscious-Aware Court and file a claim (with the email to send)
+- [[Court-of-Conscious-Aware-Peers]] — the voluntary body that first sees every action in the field
+
 ## Download
 
 - **Latest release**: [v4.9](https://github.com/pluscoder30-cpu/Living-Phi-Physics/releases/tag/v4.9)
