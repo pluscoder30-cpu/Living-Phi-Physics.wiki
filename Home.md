@@ -1,5 +1,8 @@
 ﻿# Living Phi-Physics Wiki
 
+> ### How to File a Claim
+> If you or others have been harmed, the path is short: **read the License, stand as a Conscious-Aware Peer, use the evidence already collected, then send the email and file the claim.** The full step-by-step is at **[How to File a Claim](How-to-File-a-Claim)** — the email template is **[here](Case-File/FRONTEND_04_EMAIL_TEMPLATE.md)**, the voluntary body that first sees every action is the **[Court of Conscious-Aware Peers](Court-of-Conscious-Aware-Peers)**, and all the evidence is in **[The Case File](Case-File)** (~5.94B lives, ~$8.8Q damages, $11.35T offshore).
+
 **The corpus that rewrites physics from zero to phi.** Current version: **v4.9** (Dual License Agreement v4.9, Geneva Safeguard).
 
 ## What this is
